@@ -1,5 +1,8 @@
 {
   "scripts": {
     "dev": "npx tsx"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
   }
 }
