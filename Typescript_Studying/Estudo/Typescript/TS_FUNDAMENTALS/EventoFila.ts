@@ -17,5 +17,3 @@ function processarEvento(evento: EventoSistema): string {
   }
   return `Tipo: ${evento.tipo} Usuario: ${evento.usuario}`;
 }
-
-console.log(filaEventos.map(processarEvento));
